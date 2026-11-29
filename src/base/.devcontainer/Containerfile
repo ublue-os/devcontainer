@@ -21,6 +21,7 @@ dnf5 install -y \
     ShellCheck \
     cpp \
     erofs-utils \
+    gettext-envsubst \
     just \
     openssl \
     python3 \
