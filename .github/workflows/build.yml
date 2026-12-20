@@ -104,7 +104,7 @@ jobs:
           - latest
           - titanoboa
     container:
-      image: "ghcr.io/ublue-os/devcontainer:latest-x86_64@sha256:8faa085f616ee3375f091150234c83696f8508b2afd12cb1252d5a5eba5d1ca4"
+      image: "ghcr.io/ublue-os/devcontainer:latest-x86_64@sha256:5e0141d32660a8fdb12d3ae7e0501fb0a1aba454bacd0be2478fb6fa2d790248"
       options: "--privileged --volume /var/lib/containers:/var/lib/containers --security-opt seccomp=unconfined --security-opt label=disable --user 0:0"
     steps:
       - name: Image name
